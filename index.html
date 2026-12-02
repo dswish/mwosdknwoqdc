@@ -6,79 +6,7 @@
   <meta name="description" content="A personal portfolio website.">
   <title>Dean Baker | Portfolio</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    /* Keep the portfolio in one vertical, scrollable column. */
-    html { scroll-behavior: smooth; }
-    body { overflow-x: hidden; }
-    main { display: block; }
 
-    /* About section: image first, then introduction, both centered. */
-    .hero-grid {
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      gap: 2rem;
-    }
-    .avatar-frame {
-      order: 0;
-      float: none !important;
-      justify-self: auto !important;
-      align-self: center !important;
-      width: min(100%, 320px);
-      max-width: 320px;
-      margin: 0 auto 1rem;
-    }
-    .avatar-frame img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-    .hero-copy {
-      order: 1;
-      width: 100%;
-      max-width: 100%;
-      text-align: left;
-    }
-
-    /* Every portfolio topic sits below the introduction, one after another. */
-    .topic-grid {
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      gap: 1.5rem;
-      width: 100%;
-    }
-    .topic-grid > section,
-    .topic-card,
-    .content-section {
-      display: block;
-      float: none !important;
-      position: static !important;
-      width: 100% !important;
-      max-width: 100% !important;
-      grid-column: auto !important;
-      margin-left: 0 !important;
-      margin-right: 0 !important;
-      box-sizing: border-box;
-    }
-    .topic-card > .container,
-    .content-section > .container {
-      width: 100%;
-      max-width: 100%;
-      margin-left: 0;
-      margin-right: 0;
-    }
-    #ai-log {
-      width: 100%;
-      max-width: 100%;
-      margin-left: 0;
-      margin-right: 0;
-    }
-    @media (max-width: 700px) {
-      .hero-grid, .topic-grid { gap: 1.25rem; }
-      .avatar-frame { width: min(100%, 260px); }
-    }
-  </style>
 
 </head>
 <body>
@@ -168,7 +96,6 @@
           public release of ChatGPT in 2022. Today, AI can generate text,
           images, audio, and code while continuing to evolve rapidly.
         </p>
-      </div>
       </div>
     </section>
     <section id="ethics" class="content-section topic-card tinted-section">
