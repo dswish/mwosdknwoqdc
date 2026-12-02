@@ -79,7 +79,10 @@ main { display: block; padding: 2rem 0 3rem; }
 }
 .avatar-frame img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .avatar-frame figcaption { padding-top: .35rem; color: var(--muted); font-size: .9rem; }
-.hero-copy { order: 1; width: 100%; max-width: none; text-align: left; }
+.hero-copy { order: 1; display: block; width: 100%; max-width: none; text-align: left !important; }
+#about, #about .container, #about .hero-grid, #about .hero-copy, #about .intro, #about h1, #about .eyebrow { text-align: left !important; }
+#about .hero-copy { margin: 0; padding: 0; }
+#about .intro { display: block; margin: 0 0 1rem; }
 .eyebrow, .section-number {
   margin: 0 0 .45rem;
   color: var(--green-700);
