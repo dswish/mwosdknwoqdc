@@ -7,8 +7,77 @@
   <meta name="description" content="A personal portfolio website.">
   <title>Dean Baker | Portfolio</title>
   <link rel="stylesheet" href="style.css">
-</head>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { overflow-x: hidden; }
+    main { display: block; }
 
+    .hero-grid {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: stretch !important;
+      gap: 2rem;
+    }
+    .avatar-frame {
+      order: 0;
+      float: none !important;
+      justify-self: auto !important;
+      align-self: center !important;
+      width: min(100%, 320px);
+      max-width: 320px;
+      margin: 0 auto 1rem;
+    }
+    .avatar-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .hero-copy {
+      order: 1;
+      width: 100%;
+      max-width: 100%;
+      text-align: left;
+    }
+
+    .topic-grid {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: stretch !important;
+      gap: 1.5rem;
+      width: 100%;
+    }
+    .topic-grid > section,
+    .topic-card,
+    .content-section {
+      display: block;
+      float: none !important;
+      position: static !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      grid-column: auto !important;
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+      box-sizing: border-box;
+    }
+    .topic-card > .container,
+    .content-section > .container {
+      width: 100%;
+      max-width: 100%;
+      margin-left: 0;
+      margin-right: 0;
+    }
+    #ai-log {
+      width: 100%;
+      max-width: 100%;
+      margin-left: 0;
+      margin-right: 0;
+    }
+    @media (max-width: 700px) {
+      .hero-grid, .topic-grid { gap: 1.25rem; }
+      .avatar-frame { width: min(100%, 260px); }
+    }
+  </style>
+</head>
 <body>
   <header class="site-header">
     <div class="container nav-wrapper">
@@ -27,24 +96,57 @@
   </header>
 
   <main>
+    <section id="about" class="hero-section">
+      <div class="container hero-grid">
+        <figure class="avatar-frame">
+          <img src="profile-photo.webp" alt="Dean Baker avatar">
+          <figcaption>Dean Baker</figcaption>
+        </figure>
 
-    <!-- ABOUT ME: KEEP YOUR ORIGINAL SECTION AND IMAGE UNCHANGED -->
-    <!-- Keep your existing About section here, including the complete embedded image source. -->
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1>Dean Baker</h1>
+          <p class="intro">
+            My name is Dean Baker. I am 19 years old and live in Havertown,
+            Pennsylvania. I currently attend Drexel University, where I am
+            interested in studying Computer Science.
+          </p>
+          <p class="intro">
+            As a kid, I loved exploring different computer applications and
+            websites. As I grew up, I became especially interested in learning
+            more about artificial intelligence and how widely it is now used.
+            I am taking this course to gain valuable experience that I can use
+            after college as I pursue a career in the technology industry.
+          </p>
+          <p class="intro">
+            Grammarly was the first AI-powered tool I remember using. Its
+            ability to support better grammar and writing felt revolutionary.
+            At the same time, my biggest concern about AI is that people may
+            use it in harmful ways, create disturbing content, or use it to
+            automate jobs without considering the impact on people and
+            communities.
+          </p>
+          <p class="intro">
+            I am most excited to identify and discuss ethical issues associated
+            with AI and machine learning and their societal implications. My
+            goal is to better understand how we can use generative AI
+            responsibly and correctly. Outside of technology, I am also a very
+            good cook and enjoy creating all kinds of dishes, even when they
+            are simple.
+          </p>
+          <a class="button" href="mailto:djb447@drexel.edu">Get in touch</a>
+        </div>
+      </div>
+    </section>
 
     <div class="container">
       <div class="topic-grid">
 
-        <!-- HISTORY -->
         <section id="history" class="content-section topic-card">
           <div class="container">
             <p class="section-number">01 / History</p>
-
-            <p class="learning-objective">
-              <em>Explain key moments in the historical development of AI and ML and relate them to modern AI systems.</em>
-            </p>
-
+            <p class="learning-objective"><em>Explain key moments in the historical development of AI and ML and relate them to modern AI systems.</em></p>
             <h2>Understanding AI history gives me the context to recognize how today's systems developed.</h2>
-
             <p class="intro">
               Artificial Intelligence (AI) has evolved through several major
               phases since its beginnings in the 1950s. The field formally began
@@ -56,7 +158,6 @@
               known as the AI Winters during the 1970s and late 1980s, when
               funding and interest declined.
             </p>
-
             <p class="intro">
               AI experienced a resurgence in the 1990s with the rise of machine
               learning, which allowed systems to learn patterns directly from
@@ -68,32 +169,17 @@
               public release of ChatGPT in 2022. Today, AI can generate text,
               images, audio, and code while continuing to evolve rapidly.
             </p>
-
             <p class="intro">
-              These historical developments explain why modern AI systems can
-              perform tasks that earlier programs could not. Early rule-based
-              systems followed instructions written by people, while machine
-              learning systems learn patterns from data. Deep learning improved
-              the ability to recognize complex patterns, and transformer models
-              made it possible for large language models to process and generate
-              language. Modern tools combine ideas from these earlier periods,
-              showing how progress in algorithms, data, and computing power
-              shaped the AI systems used today.
+              These historical developments explain why modern AI systems can perform tasks that earlier programs could not. Early rule-based systems followed instructions written by people, while machine learning systems learn patterns from data. Deep learning improved the ability to recognize complex patterns, and transformer models made it possible for large language models to process and generate language. Modern tools combine ideas from these earlier periods, showing how progress in algorithms, data, and computing power shaped the AI systems used today.
             </p>
           </div>
         </section>
 
-        <!-- ETHICS -->
         <section id="ethics" class="content-section topic-card tinted-section">
           <div class="container">
             <p class="section-number">02 / Ethics</p>
-
-            <p class="learning-objective">
-              <em>Identify and discuss ethical issues associated with AI and ML and their societal implications.</em>
-            </p>
-
+            <p class="learning-objective"><em>Identify and discuss ethical issues associated with AI and ML and their societal implications.</em></p>
             <h2>Examining AI ethics helps me understand how responsible choices affect people and society.</h2>
-
             <p class="intro">
               AI ethics focuses on ensuring that AI systems are fair, trustworthy,
               and used responsibly. One major concern is bias, where AI systems
@@ -104,7 +190,6 @@
               development requires regular auditing and monitoring to reduce
               these biases and promote fairness.
             </p>
-
             <p class="intro">
               Privacy and trust are also significant ethical concerns. AI systems
               often process large amounts of personal information, creating risks
@@ -116,33 +201,17 @@
               organizations continue developing regulations and guidelines to
               ensure these technologies benefit society while minimizing harm.
             </p>
-
             <p class="intro">
-              These concerns have real effects on individuals and society.
-              Biased systems can lead to unfair decisions, while data collection
-              can threaten privacy when people do not know how their information
-              is being used. AI-generated misinformation can make it harder to
-              distinguish reliable information from false content, and
-              automation can change jobs and workplaces. Addressing these issues
-              means evaluating systems before and after they are deployed,
-              protecting personal information, explaining how important decisions
-              are made, and ensuring that people can question or appeal decisions
-              that affect them.
+              These concerns have real effects on individuals and society. Biased systems can lead to unfair decisions, while data collection can threaten privacy when people do not know how their information is being used. AI-generated misinformation can make it harder to distinguish reliable information from false content, and automation can change jobs and workplaces. Addressing these issues means evaluating systems before and after they are deployed, protecting personal information, explaining how important decisions are made, and ensuring that people can question or appeal decisions that affect them.
             </p>
           </div>
         </section>
 
-        <!-- SEARCH -->
         <section id="search" class="content-section topic-card">
           <div class="container">
             <p class="section-number">03 / Search</p>
-
-            <p class="learning-objective">
-              <em>Describe how core AI techniques such as search and adversarial reasoning are used to model intelligent behavior.</em>
-            </p>
-
+            <p class="learning-objective"><em>Describe how core AI techniques such as search and adversarial reasoning are used to model intelligent behavior.</em></p>
             <h2>Studying AI-powered search helps me find, evaluate, and use information more effectively.</h2>
-
             <p class="intro">
               Search algorithms are fundamental tools that allow AI systems to
               find solutions to problems by exploring possible actions and
@@ -153,7 +222,6 @@
               it can no longer continue. These approaches help AI systems navigate
               environments and identify valid solutions.
             </p>
-
             <p class="intro">
               More advanced search techniques, such as A* Search, improve
               efficiency by using heuristics to estimate how close a state is to
@@ -164,33 +232,17 @@
               and autonomous systems, where finding efficient paths and decisions
               is essential.
             </p>
-
             <p class="intro">
-              Search and adversarial reasoning model intelligent behavior by
-              representing decisions as choices among possible actions and
-              outcomes. Search algorithms help an agent find a path or plan,
-              while heuristic methods such as A* guide the agent toward promising
-              choices more efficiently. In adversarial settings, such as games,
-              minimax considers both the agent’s goals and an opponent’s possible
-              responses. Alpha-beta pruning makes this process faster by avoiding
-              branches that cannot affect the final choice. These techniques are
-              useful because they allow an AI agent to plan ahead, compare
-              alternatives, and respond strategically.
+              Search and adversarial reasoning model intelligent behavior by representing decisions as choices among possible actions and outcomes. Search algorithms help an agent find a path or plan, while heuristic methods such as A* guide the agent toward promising choices more efficiently. In adversarial settings, such as games, minimax considers both the agent’s goals and an opponent’s possible responses. Alpha-beta pruning makes this process faster by avoiding branches that cannot affect the final choice. These techniques are useful because they allow an AI agent to plan ahead, compare alternatives, and respond strategically.
             </p>
           </div>
         </section>
 
-        <!-- LEARNING MODELS -->
         <section id="learning-models" class="content-section topic-card tinted-section">
           <div class="container">
             <p class="section-number">04 / Learning Models</p>
-
-            <p class="learning-objective">
-              <em>Explain fundamental machine learning approaches and distinguish between major learning paradigms.</em>
-            </p>
-
+            <p class="learning-objective"><em>Explain fundamental machine learning approaches and distinguish between major learning paradigms.</em></p>
             <h2>Learning how models learn helps me understand their capabilities, limitations, and real-world results.</h2>
-
             <p class="intro">
               AI systems can learn in several different ways depending on the
               information available. Supervised learning uses labeled examples
@@ -201,7 +253,6 @@
               which are used for tasks such as medical diagnosis, fraud detection,
               and price prediction.
             </p>
-
             <p class="intro">
               Unsupervised learning works without labeled data and focuses on
               discovering hidden patterns or structures within datasets. Techniques
@@ -214,34 +265,17 @@
               modern machine learning and support a wide variety of AI
               applications.
             </p>
-
             <p class="intro">
-              The main learning paradigms differ in the kind of feedback a model
-              receives. Supervised learning uses labeled examples, so the model
-              can compare its predictions with known answers. Unsupervised
-              learning uses data without labels and tries to discover patterns,
-              groups, or structure. Reinforcement learning involves an agent
-              interacting with an environment and learning from rewards or
-              penalties for its actions. These differences determine which
-              approach is appropriate: supervised learning is useful when
-              examples with answers are available, unsupervised learning is
-              useful for exploring data, and reinforcement learning is useful
-              when an agent must learn a sequence of actions through experience.
+              The main learning paradigms differ in the kind of feedback a model receives. Supervised learning uses labeled examples, so the model can compare its predictions with known answers. Unsupervised learning uses data without labels and tries to discover patterns, groups, or structure. Reinforcement learning involves an agent interacting with an environment and learning from rewards or penalties for its actions. These differences determine which approach is appropriate: supervised learning is useful when examples with answers are available, unsupervised learning is useful for exploring data, and reinforcement learning is useful when an agent must learn a sequence of actions through experience.
             </p>
           </div>
         </section>
 
-        <!-- GENERATIVE AI / LLMS -->
         <section id="generative-ai" class="content-section topic-card">
           <div class="container">
             <p class="section-number">05 / Generative AI/LLMs</p>
-
-            <p class="learning-objective">
-              <em>Describe how generative AI and large language models operate at a conceptual level and evaluate their appropriate use.</em>
-            </p>
-
+            <p class="learning-objective"><em>Describe how generative AI and large language models operate at a conceptual level and evaluate their appropriate use.</em></p>
             <h2>Exploring generative AI and LLMs helps me create useful results while using AI responsibly.</h2>
-
             <p class="intro">
               Generative AI refers to systems that create new content rather than
               simply classifying or predicting existing data. Large Language
@@ -252,7 +286,6 @@
               built using transformer architectures, which enable them to process
               and generate coherent text, code, and other forms of content.
             </p>
-
             <p class="intro">
               Generative AI has many practical applications, including chatbots,
               software development assistance, document drafting, image
@@ -264,18 +297,8 @@
               verification, and human review are often used to improve reliability
               and ensure responsible use of these powerful technologies.
             </p>
-
             <p class="intro">
-              At a conceptual level, a large language model processes text as
-              tokens and uses patterns learned during training to predict likely
-              next tokens, building a response piece by piece. Generative AI can
-              be useful for brainstorming, explaining ideas, summarizing, and
-              helping with creative or technical tasks. However, its output can
-              contain errors, bias, or made-up information, so it should not
-              automatically be treated as fact. Appropriate use means checking
-              important claims, protecting private information, following
-              assignment or workplace rules, and using human judgment for
-              decisions where accuracy and fairness matter.
+              At a conceptual level, a large language model processes text as tokens and uses patterns learned during training to predict likely next tokens, building a response piece by piece. Generative AI can be useful for brainstorming, explaining ideas, summarizing, and helping with creative or technical tasks. However, its output can contain errors, bias, or made-up information, so it should not automatically be treated as fact. Appropriate use means checking important claims, protecting private information, following assignment or workplace rules, and using human judgment for decisions where accuracy and fairness matter.
             </p>
           </div>
         </section>
@@ -283,8 +306,36 @@
       </div>
     </div>
 
-    <!-- KEEP YOUR ORIGINAL AI COLLABORATION LOG HERE, UNCHANGED -->
+    <section id="ai-log" class="content-section tinted-section">
+      <div class="container">
+        <p class="section-number">06 / AI Collaboration</p>
+        <h2>My AI collaboration log makes the thinking behind each project visible.</h2>
+        <div class="collaboration-log">
 
+          <article class="log-entry">
+            <h3>Portfolio foundation</h3>
+            <p class="log-prompt">“I'm building a personal portfolio website with plain HTML and CSS. I want a home page with my About Me text (I'll write that part myself and paste it in) and a photo/avatar image I'll provide, a nav bar with short labels for five more sections/pages, and each of those sections starting with its full outcome sentence as a heading, with 'Evidence coming soon' underneath for now. My color preference is Green, and I want the overall feel to be Clean. Give me the HTML and CSS files.”</p>
+            <p class="log-citation">GitHub. (2026). <em>GitHub Copilot</em> [AI assistant]. <a href="https://github.com/features/copilot">https://github.com/features/copilot</a></p>
+            <p class="log-outcome"><strong>Outcome:</strong> Created a responsive starting point for this portfolio.</p>
+          </article>
+
+          <article class="log-entry">
+            <h3>Adding the AI collaboration log</h3>
+            <p class="log-prompt">“Can you add an AI collaboration log?”</p>
+            <p class="log-citation">GitHub. (2026). <em>GitHub Copilot</em> [AI assistant]. <a href="https://github.com/features/copilot">https://github.com/features/copilot</a></p>
+            <p class="log-outcome"><strong>Outcome:</strong> Added the AI Collaboration section and recorded this website-building conversation.</p>
+          </article>
+
+          <article class="log-entry">
+            <h3>Organizing the About Me essay</h3>
+            <p class="log-prompt">“Can you organize this short essay and put it into my about me.”</p>
+            <p class="log-citation">GitHub. (2026). <em>GitHub Copilot</em> [AI assistant]. <a href="https://github.com/features/copilot">https://github.com/features/copilot</a></p>
+            <p class="log-outcome"><strong>Outcome:</strong> Added the organized first-person essay to the About Me section.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
