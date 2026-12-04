@@ -102,9 +102,8 @@ main {
   padding: 2rem 0 3rem;
 }
 
-/* ALL MAIN SECTIONS USE THE SAME BOX STYLE */
+/* SECTION BOXES */
 
-.hero-section,
 .content-section {
   width: min(100% - 2.5rem, 900px);
   margin: 0 auto 1.5rem;
@@ -113,6 +112,29 @@ main {
   border-radius: 18px;
   background: var(--paper);
   box-shadow: var(--shadow);
+}
+
+.topic-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.topic-grid > section {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  float: none;
+}
+
+.topic-card > .container,
+.content-section > .container {
+  width: 100%;
+  max-width: none;
+  margin: 0;
 }
 
 /* ABOUT SECTION */
@@ -125,7 +147,6 @@ main {
   width: 100%;
   max-width: none;
   margin: 0;
-  text-align: left;
 }
 
 .avatar-frame {
@@ -199,7 +220,7 @@ h3 {
   text-align: left;
 }
 
-/* GET IN TOUCH BUTTON */
+/* BUTTON */
 
 .button {
   display: inline-block;
@@ -217,37 +238,8 @@ h3 {
   color: white;
 }
 
-/* VERTICAL SECTION LAYOUT */
-
-.topic-grid {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 1.5rem;
-  width: 100%;
-}
-
-.topic-grid > section,
-.topic-card,
-.content-section {
-  display: block;
-  float: none;
-  position: static;
-  width: min(100% - 2.5rem, 900px);
-  max-width: 900px;
-  margin: 0 auto 1.5rem;
-}
-
-.topic-card > .container,
-.content-section > .container {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-}
-
 /* ALTERNATING SECTION BACKGROUNDS */
 
-.topic-card.tinted-section,
 .tinted-section {
   background: var(--green-50);
 }
@@ -312,10 +304,7 @@ h3 {
     padding-top: 1rem;
   }
 
-  .hero-section,
   .content-section,
-  .topic-grid > section,
-  .topic-card,
   #ai-log {
     width: calc(100% - 1.5rem);
     padding: 1.2rem;
@@ -333,5 +322,9 @@ h3 {
   .nav-list a {
     padding: 0.35rem 0.6rem;
     font-size: 0.84rem;
+  }
+
+  .avatar-frame {
+    width: min(100%, 260px);
   }
 }
